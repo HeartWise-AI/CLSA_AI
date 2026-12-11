@@ -8,3 +8,9 @@ outputs and cannot be made public.
   (branch, never fork; one scope per PR; never commit data, participant IDs, notebooks with outputs or secrets).
 - Start with `README.md` and `SKILL.md`. Inference lives in HeartWise-AI/DeepECG_Docker (`clsa_cvd` task).
 - Notion: npj revision page https://app.notion.com/p/41d0855e87b681ffa505e89b5613eda0.
+
+## HeartWise lab rules and skills
+
+Read and follow AGENTS.md (managed HeartWise rules and Notion skills, including `heartwise-dataset-update`):
+
+@AGENTS.md
